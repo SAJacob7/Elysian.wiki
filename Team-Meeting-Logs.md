@@ -1,8 +1,8 @@
-# Team Meeting 10.00
-**_Date_:** October, 2025 <br />
-**_Time_:** 11:30-1:00 PM <br />
+# Team Meeting 10.14
+**_Date_:** October 14, 2025 <br />
+**_Time_:** 9:30-11:00 AM <br />
 **_Location_:** Discord Meeting <br />
-**_Objective_:** Start Project 3 <br />
+**_Objective_:** Start Project 3 System Architecture Document <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 
 **_Individual Contributions_:** <br />
@@ -37,4 +37,45 @@
 **_Tickets Worked On_:** <br />
 * 
 
-**_Follow-Up Actions_:** <br />
+**_Follow-Up Actions_:** Meet again to finish Project 3 System Architecture Document. <br />
+
+# Team Meeting 10.15
+**_Date_:** October 15, 2025 <br />
+**_Time_:** 10:00-12:00 AM <br />
+**_Location_:** Discord Meeting <br />
+**_Objective_:** Finish Project 3 Architecture Document <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Kusuma: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Nikka:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+* Nimra: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b>
+* Sophia: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+<br/>
+
+**_Tickets Worked On_:** <br />
+* 
+
+**_Follow-Up Actions_:** Sprint 1 starts. <br />

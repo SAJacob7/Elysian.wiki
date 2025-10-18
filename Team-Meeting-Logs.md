@@ -9,7 +9,7 @@
 
 * Anna:
   * Tickets Worked On: 
-  * 
+  * Worked on the requirements and architecture documentation, specifically on the frontend architecture component.
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Kusuma: 
@@ -50,7 +50,7 @@
 
 * Anna:
   * Tickets Worked On: 
-  * 
+  * Created 3 UML diagrams for architecture.
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Kusuma: 

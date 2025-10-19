@@ -71,8 +71,8 @@
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
   * Finalized the Architecture document and also refined the Requirements Stack and Reference Story Spreadsheets and wrote descriptions for tickets.
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Estimated Person-Hours:<b> 1 hour
+  * Actual Person-Hours:<b> 2 hours
 <br/>
 
 **_Tickets Worked On_:** <br />

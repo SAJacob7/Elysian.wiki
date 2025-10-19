@@ -19,7 +19,7 @@
   * Actual Person-Hours: <b> 
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/11, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
-  * Work on Requirements Stack and added some Agile Reference Story Descriptions to the Requirements spreadsheet. 
+  * Work on Requirements Stack and added some Agile Reference Story descriptions to the Requirements spreadsheet. 
   * Estimated Person-Hours:<b> 1 hour 
   * Actual Person-Hours:<b> 1 hour 
 * Nimra: 

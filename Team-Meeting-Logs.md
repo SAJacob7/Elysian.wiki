@@ -18,10 +18,10 @@
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Nikka:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/11, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
+  * Work on Requirements Stack and added some Agile Reference Story Descriptions to the Requirements spreadsheet. 
+  * Estimated Person-Hours:<b> 1 hour 
+  * Actual Person-Hours:<b> 1 hour 
 * Nimra: 
   * Tickets Worked On: 
   * 
@@ -36,6 +36,7 @@
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/11
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
 
 **_Follow-Up Actions_:** Meet again to finish Project 3 System Architecture Document. <br />
@@ -60,10 +61,10 @@
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Nikka:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+  * Worked on the System Architecture document, focusing on the Database component. 
+  * Estimated Person-Hours:<b> 1 hour 
+  * Actual Person-Hours:<b> 1 hour 
 * Nimra: 
   * Tickets Worked On: 
   * 

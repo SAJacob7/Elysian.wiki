@@ -8,10 +8,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * Worked on the requirements and architecture documentation, specifically on the frontend architecture component.
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
+  * Worked on the requirements and architecture documentation (including UML diagrams), specifically on the frontend architecture component.
+  * Estimated Person-Hours: <b> 2 hours
+  * Actual Person-Hours: <b> 2 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 
@@ -50,10 +50,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * Created 3 UML diagrams for architecture.
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+  * Finished the architecture document, Requirements Stack and Reference Story Spreadsheets, and created the tickets for Sprint 1.
+  * Estimated Person-Hours: <b> 1 hour
+  * Actual Person-Hours: <b> 2 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 

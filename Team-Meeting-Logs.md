@@ -28,7 +28,7 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Sophia: 
-  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
   * Worked on the AI Recommendation Engine Description and the Project Synopsis, while helping create the Backend UML Diagram and proof reading.
   * Estimated Person-Hours:<b> 2 hours
   * Actual Person-Hours:<b> 2 hours
@@ -36,6 +36,7 @@
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
 
 **_Follow-Up Actions_:** Meet again to finish Project 3 System Architecture Document. <br />
 
@@ -77,5 +78,6 @@
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
 
 **_Follow-Up Actions_:** Sprint 1 starts. <br />

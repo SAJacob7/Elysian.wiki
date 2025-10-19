@@ -23,10 +23,10 @@
   * Estimated Person-Hours:<b> 1 hour 
   * Actual Person-Hours:<b> 1 hour 
 * Nimra: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
+  * Worked on architecture and requirements documentation + spreadsheets.
+  * Estimated Person-Hours:<b> 2 Hour
+  * Actual Person-Hours:<b>2 Hour
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
   * Worked on the AI Recommendation Engine Description and the Project Synopsis, while helping create the Backend UML Diagram and proof reading.
@@ -66,10 +66,10 @@
   * Estimated Person-Hours:<b> 1 hour 
   * Actual Person-Hours:<b> 1 hour 
 * Nimra: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
+  * Worked on the System Architecture document and specifically wrote the explanation for "Authentication" section.
+  * Estimated Person-Hours:<b> 1 Hour
+  * Actual Person-Hours:<b>2 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
   * Finalized the Architecture document and also refined the Requirements Stack and Reference Story Spreadsheets and wrote descriptions for tickets.

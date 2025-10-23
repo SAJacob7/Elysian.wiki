@@ -119,8 +119,8 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours:<b> 3 hours
   * Actual Person-Hours:<b> 6.5 hours
 * Sophia: 
-  * Tickets Worked On: I worked on initializing the React Native app with Expo Go. Then, I created the sign in page and connected it to the sign up page, the home page after login, and helped create the logic flow between the app. I also finished all the descriptions of the tickets, and tried to do the Firebase integration into the React app, which Kusuma is doing now.
-  * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
+  * I worked on initializing the React Native app with Expo Go. Then, I created the sign in page and connected it to the sign up page, the home page after login, and helped create the logic flow between the app. I also finished all the descriptions of the tickets, and tried to do the Firebase integration into the React app, which Kusuma is doing now.
   * Estimated Person-Hours: <b> 3 hours
   * Actual Person-Hours:<b> 6.5 hours
 <br/>

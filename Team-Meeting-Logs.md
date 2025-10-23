@@ -107,10 +107,10 @@
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Nikka:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
+  * Helped with initializing the React Native app with Expo Go on Xcode. I also worked on the layout of the Create Account page and connected it from the Sign up page to the Sign in page. 
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 5 hours 
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/7,
 https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5,
@@ -131,7 +131,6 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/7
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14
-
-
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
 
 **_Follow-Up Actions_:** Sprint 1 is due Sunday, October 26th. <br />

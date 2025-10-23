@@ -52,27 +52,27 @@
 
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
-  * Finished the architecture document, Requirements Stack and Reference Story Spreadsheets, and created the tickets for Sprint 1.
+  * Finished the architecture document, Requirements Stack and Reference Story Spreadsheets, and created the tickets for Sprint 1. We all did the Figma Framework together with Anna having created the template, finalized the tech stack tools, and create questions to build user profile.
   * Estimated Person-Hours: <b> 1 hour
   * Actual Person-Hours: <b> 2 hours
 * Kusuma: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
-  * Finished the architecture document and Requirements Stack and Reference Story Spreadsheets.
+  * Finished the architecture document and Requirements Stack and Reference Story Spreadsheets. We all did the Figma Framework together with Anna having created the template, finalized the tech stack tools, and create questions to build user profile.
   * Estimated Person-Hours: <b> 1 hour
   * Actual Person-Hours: <b>  2 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
-  * Worked on the System Architecture document, focusing on the Database component. 
+  * Worked on the System Architecture document, focusing on the Database component.  We all did the Figma Framework together with Anna having created the template, finalized the tech stack tools, and create questions to build user profile.
   * Estimated Person-Hours:<b> 1 hour 
   * Actual Person-Hours:<b> 1 hour 
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
-  * Worked on the System Architecture document and specifically wrote the explanation for "Authentication" section.
+  * Worked on the System Architecture document and specifically wrote the explanation for "Authentication" section. We all did the Figma Framework together with Anna having created the template, finalized the tech stack tools, and create questions to build user profile.
   * Estimated Person-Hours:<b> 1 Hour
   * Actual Person-Hours:<b> 2 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
-  * Finalized the Architecture document and also refined the Requirements Stack and Reference Story Spreadsheets and wrote descriptions for tickets.
+  * Finalized the Architecture document and also refined the Requirements Stack and Reference Story Spreadsheets and wrote descriptions for tickets. We all did the Figma Framework together with Anna having created the template, finalized the tech stack tools, and create questions to build user profile.
   * Estimated Person-Hours:<b> 1 hour
   * Actual Person-Hours:<b> 2 hours
 <br/>
@@ -80,6 +80,10 @@
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/1
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/11
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/3
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/4
 
 **_Follow-Up Actions_:** Sprint 1 starts. <br />
 
@@ -113,10 +117,10 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: I worked on initializing the React Native app with Expo Go. Then, I created the sign in page and connected it to the sign up page, the home page after login, and helped create the logic flow between the app. I also finished all the descriptions of the tickets, and tried to do the Firebase integration into the React app, which Kusuma is doing now.
+  * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
+  * Estimated Person-Hours: <b> 3 hours
+  * Actual Person-Hours:<b> 6.5 hours
 <br/>
 
 **_Tickets Worked On_:** <br />

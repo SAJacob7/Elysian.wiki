@@ -83,7 +83,7 @@
 
 **_Follow-Up Actions_:** Sprint 1 starts. <br />
 
-# Team Meeting 10.12
+# Team Meeting 10.22
 **_Date_:** October 22, 2025 <br />
 **_Time_:** 4:00-10:00 PM <br />
 **_Location_:** Discord Meeting <br />

@@ -124,7 +124,10 @@
 <br/>
 
 **_Tickets Worked On_:** <br />
-* 
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
 
 
 **_Follow-Up Actions_:** Sprint 1 is due Sunday, October 26th. <br />

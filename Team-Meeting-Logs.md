@@ -112,10 +112,12 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 * Nimra: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/7,
+https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5,
+https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
+  *  I built the landing page and worked with Sophia and Anna on creating the sign-in and sign-up pages. We connected all the pages so the app starts on the landing page, then moves to sign-in with an option to sign up, and finally goes to the home page after login. I also initiated the React Native app on Xcode using Expo Go (based on a tutorial Sophia found).
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 6.5 hours
 * Sophia: 
   * Tickets Worked On: I worked on initializing the React Native app with Expo Go. Then, I created the sign in page and connected it to the sign up page, the home page after login, and helped create the logic flow between the app. I also finished all the descriptions of the tickets, and tried to do the Firebase integration into the React app, which Kusuma is doing now.
   * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
@@ -125,9 +127,11 @@
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/5
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/7
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14
-* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16
+
 
 
 **_Follow-Up Actions_:** Sprint 1 is due Sunday, October 26th. <br />

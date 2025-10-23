@@ -69,7 +69,7 @@
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
   * Worked on the System Architecture document and specifically wrote the explanation for "Authentication" section.
   * Estimated Person-Hours:<b> 1 Hour
-  * Actual Person-Hours:<b>2 Hours
+  * Actual Person-Hours:<b> 2 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/2
   * Finalized the Architecture document and also refined the Requirements Stack and Reference Story Spreadsheets and wrote descriptions for tickets.
@@ -82,3 +82,45 @@
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/12
 
 **_Follow-Up Actions_:** Sprint 1 starts. <br />
+
+# Team Meeting 10.12
+**_Date_:** October 22, 2025 <br />
+**_Time_:** 4:00-10:00 PM <br />
+**_Location_:** Discord Meeting <br />
+**_Objective_:** Start Sprint 1 <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Kusuma: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Nikka:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 1
+  * Actual Person-Hours:<b> 
+* Nimra: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b>
+* Sophia: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 2
+<br/>
+
+**_Tickets Worked On_:** <br />
+* 
+
+
+**_Follow-Up Actions_:** Sprint 1 is due Sunday, October 26th. <br />

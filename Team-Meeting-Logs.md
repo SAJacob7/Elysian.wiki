@@ -105,7 +105,7 @@
 * Nikka:
   * Tickets Worked On: 
   * 
-  * Estimated Person-Hours:<b> 1
+  * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 * Nimra: 
   * Tickets Worked On: 
@@ -116,7 +116,7 @@
   * Tickets Worked On: 
   * 
   * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 2
+  * Actual Person-Hours:<b> 
 <br/>
 
 **_Tickets Worked On_:** <br />

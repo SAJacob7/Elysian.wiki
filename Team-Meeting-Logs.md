@@ -102,10 +102,10 @@
   * Estimated Person-Hours: <b> 3 hours
   * Actual Person-Hours: <b> 6.5 hours
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/15, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13
+  * Worked on getting Firebase to work with our app. Looking into integrate suitable features for the app. Facing some issues, trying to resolve them currently.
+  * Estimated Person-Hours: <b> 3 hours
+  * Actual Person-Hours: <b> 10 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
   * Helped with initializing the React Native app with Expo Go on Xcode. I also worked on the layout of the Create Account page and connected it from the Sign up page to the Sign in page. 

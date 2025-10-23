@@ -97,10 +97,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/15, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13
+  * Worked with Sophia at the start to initialize Firebase and integrate it with the app. We ran into some issues and tried recreating the initial app. The task was later passed to Kusuma. I then worked on the landing page for the user and helped Sophia and Nimra debug other pages that were created, as well as, the different flows of the app. In addition, I filled out some of the ticket descriptions on GitHub.
+  * Estimated Person-Hours: <b> 3 hours
+  * Actual Person-Hours: <b> 6.5 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 
@@ -132,5 +132,6 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/13
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/14
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/15
 
 **_Follow-Up Actions_:** Sprint 1 is due Sunday, October 26th. <br />

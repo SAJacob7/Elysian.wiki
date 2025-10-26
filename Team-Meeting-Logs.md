@@ -146,10 +146,10 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/users/SAJacob7/projects/5?pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+  * Worked on the Page Setup component of the app with Sophia and Nikka. Also went through the whole codebase and added comments. Renamed the components to resolve warnings.
+  * Estimated Person-Hours: <b> 2 hour
+  * Actual Person-Hours: <b> 3 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 
@@ -173,6 +173,6 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
 <br/>
 
 **_Tickets Worked On_:** <br />
-* 
+* https://github.com/users/SAJacob7/projects/5?pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
 
 **_Follow-Up Actions_:**  <br />

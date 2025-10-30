@@ -16,7 +16,7 @@
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/31
 https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
   * Work with Nimra and Sophia to research about how to implement the machine learning recommendation engine into a mobile APP. We looked into TensorFlow and Kaggle databases. We also researched about the implementation with our expo go app and firebase.
-  * Estimated Person-Hours:<b> 5 hours
+  * Estimated Person-Hours:<b> 4 hours
   * Actual Person-Hours:<b> 4 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/27

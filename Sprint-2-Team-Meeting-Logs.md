@@ -23,10 +23,11 @@
   * Estimated Person-Hours:<b> 3 hours 
   * Actual Person-Hours:<b> 3 hours 
 * Nimra: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/31
+https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
+  * Collaborated with Kusuma and Sophia and researched how to build and integrate a recommendation engine into a mobile app(like ours) using TensorFlow Recommenders and Firebase. Focus was on understanding how to store and query user data( + some data we will be fetching from Kaggle) in Firestore, retrieve it for training in TensorFlow, and finally to design an implementation plan for connecting the trained model to our app’s backend.
+  * Estimated Person-Hours:<b> 5 Hours
+  * Actual Person-Hours:<b> 4 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/31, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
   * Worked with Kusuma and Nimra to finalize a plan for how to create and integrate the AI recommendation model into the app. Needed to figure out components like querying the data, storing it, training the model, finding a dataset, and more. Also, needed to research into free tiers for all the tools that get used.

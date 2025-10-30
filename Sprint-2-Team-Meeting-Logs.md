@@ -1,6 +1,6 @@
 # Team Meeting 10.29
 **_Date_:** October 29, 2025 <br />
-**_Time_:** 4:00-6:00 PM <br />
+**_Time_:** 9:30-12:00 PM <br />
 **_Location_:** Discord Meeting <br />
 **_Objective_:** Start Sprint 2 tasks. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />

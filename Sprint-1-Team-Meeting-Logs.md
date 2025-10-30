@@ -156,10 +156,10 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Nikka:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/users/SAJacob7/projects/5 pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+  * Worked with Sophia and Anna to finish the Profile Set Up question component. 
+  * Estimated Person-Hours:<b> 2 hours 
+  * Actual Person-Hours:<b> 3 hours 
 * Nimra: 
   * Tickets Worked On: 
   * 

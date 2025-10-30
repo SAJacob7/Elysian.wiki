@@ -151,10 +151,10 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours: <b> 2 hour
   * Actual Person-Hours: <b> 3 hours
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/6
+  * Worked on the the Firestore database and user authentication feature with Nimra. We created tables to store user profiles and their responses
+  * Estimated Person-Hours: <b> 2 hour
+  * Actual Person-Hours: <b> 3 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
   * Worked with Sophia and Anna to finish the Profile Set Up question component. 

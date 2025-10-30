@@ -146,7 +146,7 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: https://github.com/users/SAJacob7/projects/5?pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
   * Worked on the Page Setup component of the app with Sophia and Nikka. Also went through the whole codebase and added comments. Renamed the components to resolve warnings.
   * Estimated Person-Hours: <b> 2 hour
   * Actual Person-Hours: <b> 3 hours
@@ -156,7 +156,7 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Nikka:
-  * Tickets Worked On: https://github.com/users/SAJacob7/projects/5 pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
   * Worked with Sophia and Anna to finish the Profile Set Up question component. 
   * Estimated Person-Hours:<b> 2 hours 
   * Actual Person-Hours:<b> 3 hours 
@@ -166,13 +166,13 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Sophia: 
-  * Tickets Worked On: https://github.com/users/SAJacob7/projects/5?pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
   * Worked with Kusuma to fix up the Firebase Firestore database and then integrate it into the existing pages setup in the previous meeting. Worked on the Profile Setup page with Anna and Nikka to ask users questions about their preferences. I then tested the app for different use cases and checked to see if it would store properly.
   * Estimated Person-Hours:<b> 2 hours
   * Actual Person-Hours:<b> 3 hours
 <br/>
 
 **_Tickets Worked On_:** <br />
-* https://github.com/users/SAJacob7/projects/5?pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
 
-**_Follow-Up Actions_:**  <br />
+**_Follow-Up Actions_:** Start Sprint 2 next meeting. <br />

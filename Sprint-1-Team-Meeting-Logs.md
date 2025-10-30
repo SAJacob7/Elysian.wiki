@@ -166,10 +166,10 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/users/SAJacob7/projects/5?pane=issue&itemId=133911238&issue=SAJacob7%7CCapstone_Team_Generated_Group30_Project%7C9
+  * Worked with Kusuma to fix up the Firebase Firestore database and then integrate it into the existing pages setup in the previous meeting. Worked on the Profile Setup page with Anna and Nikka to ask users questions about their preferences. I then tested the app for different use cases and checked to see if it would store properly.
+  * Estimated Person-Hours:<b> 2 hours
+  * Actual Person-Hours:<b> 3 hours
 <br/>
 
 **_Tickets Worked On_:** <br />

@@ -28,13 +28,14 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/31, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
+  * Worked with Kusuma and Nimra to finalize a plan for how to create and integrate the AI recommendation model into the app. Needed to figure out components like querying the data, storing it, training the model, finding a dataset, and more. Also, needed to research into free tiers for all the tools that get used.
+  * Estimated Person-Hours:<b> 4 hours
+  * Actual Person-Hours:<b> 4 hours
 <br/>
 
 **_Tickets Worked On_:** <br />
-* 
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/31
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
 
 **_Follow-Up Actions_:**  <br />

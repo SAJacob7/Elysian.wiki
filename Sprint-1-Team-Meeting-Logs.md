@@ -161,10 +161,11 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/16,
   * Estimated Person-Hours:<b> 2 hours 
   * Actual Person-Hours:<b> 3 hours 
 * Nimra: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/6
+https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/10
+  * Collaborated with Kusuma to build and connect the Firebase database for our app by creating tables to store user profiles and their responses. Also implemented the backend endpoints so that when a user fills out their profile, their data is stored in the database under their unique user ID.
+  * Estimated Person-Hours:<b> 2 Hours
+  * Actual Person-Hours:<b> 3 Hours
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/9
   * Worked with Kusuma to fix up the Firebase Firestore database and then integrate it into the existing pages setup in the previous meeting. Worked on the Profile Setup page with Anna and Nikka to ask users questions about their preferences. I then tested the app for different use cases and checked to see if it would store properly.

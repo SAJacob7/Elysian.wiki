@@ -41,4 +41,46 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/27
 
-**_Follow-Up Actions_:**  <br />
+**_Follow-Up Actions_:** Continue working on Sprint 2.  <br />
+
+# Team Meeting 11.01
+**_Date_:** November 1, 2025 <br />
+**_Time_:** 3:00-5:30 PM <br />
+**_Location_:** Discord Meeting <br />
+**_Objective_:** Start Sprint 2 tasks. <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On:
+  * 
+  * Estimated Person-Hours: <b> 
+  * Actual Person-Hours: <b> 
+* Kusuma: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b>
+* Nikka:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+* Nimra: 
+  * Tickets Worked On: 
+  *
+  * Estimated Person-Hours:<b>
+  * Actual Person-Hours:<b> 
+* Sophia: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:<b> 
+  * Actual Person-Hours:<b> 
+<br/>
+
+**_Tickets Worked On_:** <br />
+* 
+* 
+
+**_Follow-Up Actions_:** Continue working on Sprint 2. <br />

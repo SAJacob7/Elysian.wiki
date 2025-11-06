@@ -63,10 +63,10 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b>
 * Nikka:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/23, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/25
+  * Did research on how to create and integrate the model, attempting multiple times with my group members. I also work on Sprint 2 documentation and created the Sprint 3 requirements in Github. 
+  * Estimated Person-Hours:<b> 5 hours 
+  * Actual Person-Hours:<b> 5 hours
 * Nimra: 
   * Tickets Worked On: 
   *

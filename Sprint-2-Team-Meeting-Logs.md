@@ -73,14 +73,18 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
   * Estimated Person-Hours:<b>
   * Actual Person-Hours:<b> 
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/23, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/25, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/26, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/36, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/37
+  * I worked on creating the model for our app and then creating the backend, hosting it on Render, and integrating all of these components and the UI into the app. I also created a documentation report of how the model and app works. To integrate the .tflite model into our app, I had to create a backend. The backend consists of app.py and it will load the .tflite model and create a /recommend route. This function essentially will take in a vectored feature input (the user data) and ensure that the input is safe for the model to take in. Then, it will run the model on this test data, and receive an output of top 3 recommendations from the model. From there, it will return a JSON string of these recommendations. I also needed to host our backend so that it can actually run in the mobile app. We chose Render, since it had a free tier. First, I connected our GitHub repo (specifically the elysian_backend folder) to Render, and deployed the backend.
+ 
+  * Estimated Person-Hours:<b> 8
+  * Actual Person-Hours:<b> 10
 <br/>
 
 **_Tickets Worked On_:** <br />
-* 
-* 
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/23
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/25
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/26
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/36
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/37
 
 **_Follow-Up Actions_:** Continue working on Sprint 2. <br />

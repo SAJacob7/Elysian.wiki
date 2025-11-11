@@ -58,10 +58,10 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
   * Estimated Person-Hours: <b> 5 hours
   * Actual Person-Hours: <b> 5 hours
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b>
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/23, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/25
+  * I worked with the teach to research and implement the training/testing model. We worked on the recommenders engine making use of TensorFlow.Lite, finding the correct dataset to use for training, cleaning up the database and writing a program to query the information from our firebase database. We generated the data by using GenAI.
+  * Estimated Person-Hours: <b> 5 hours
+  * Actual Person-Hours: <b> 5 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/23, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/25
   * Did research on how to create and integrate the model, attempting multiple times with my group members. I also work on Sprint 2 documentation and created the Sprint 3 requirements in Github. 

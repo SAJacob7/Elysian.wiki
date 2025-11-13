@@ -64,7 +64,7 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
   * Actual Person-Hours: <b> 5 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/23, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/25
-  * Did research on how to create and integrate the model, attempting multiple times with my group members. I also work on Sprint 2 documentation and created the Sprint 3 requirements in Github. 
+  * Did research on how to create and integrate the model, attempting multiple times with my group members. I also worked on Sprint 2 documentation and created the Sprint 3 requirements in Github. 
   * Estimated Person-Hours:<b> 5 hours 
   * Actual Person-Hours:<b> 5 hours
 * Nimra: 
@@ -87,4 +87,4 @@ https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/22
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/36
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/37
 
-**_Follow-Up Actions_:** Continue working on Sprint 2. <br />
+**_Follow-Up Actions_:** Finish working on Sprint 2. <br />

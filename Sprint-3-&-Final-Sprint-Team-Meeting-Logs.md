@@ -23,10 +23,10 @@
   * Estimated Person-Hours:<b> 3 hours 
   * Actual Person-Hours:<b> 3 hours 
 * Nimra: 
-  * 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/39
+  * Updated and enhanced the Recommendations page for smooth and seamless User experience. Added UI components like buttons, text, etc. Followed our Figma structural requirements and made sure everything worked in the same flow. 
+  * Estimated Person-Hours:<b> 3 Hours
+  * Actual Person-Hours:<b> 3 Hours
 * Sophia: 
   * Tickets Worked On: 
   * 

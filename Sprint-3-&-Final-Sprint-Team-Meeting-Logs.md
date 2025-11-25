@@ -8,10 +8,10 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/43, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/41
+  * Worked on testing the app with different users. Provided feedback to UI designs from Nikka. Ensured UI of the front page met basic UX standards. 
+  * Estimated Person-Hours: <b> 2 hours
+  * Actual Person-Hours: <b> 2 hours
 * Kusuma: 
   * Tickets Worked On: 
   * 
@@ -50,7 +50,7 @@
 
 * Anna:
   * Tickets Worked On: 
-  * 
+  * Added 3 starting pages for first-time users entering the app. Webscraped images for recommended travel destinations.
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Kusuma: 

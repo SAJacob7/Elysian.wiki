@@ -13,10 +13,10 @@
   * Estimated Person-Hours: <b> 2 hours
   * Actual Person-Hours: <b> 2 hours
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/43, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/41
+  * Worked on testing, checking for any errors while using the app. Helped make sure there were no error that showed up while testing. Made not of possible UI improvements for the future.
+  * Estimated Person-Hours: <b> 2 hours
+  * Actual Person-Hours: <b> 2 hours
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/40
   * Updated the Profile page to have user account information from when the account was created, added a profile image, added questions and responses, and a logout button. 

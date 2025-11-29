@@ -28,15 +28,21 @@
   * Estimated Person-Hours:<b> 3 Hours
   * Actual Person-Hours:<b> 3 Hours
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/34, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/33, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/42, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/46
+  * Created the two flow of our app by letting existing users go straight to the home page, but new users would go through the create account setup. The new users will go through the AI model, have their recommendations stored in Firebase, and then they will display on the home page. The existing users will just query their recommendations from the database for their UID. I also worked on testing.
+  * Estimated Person-Hours:<b> 3 Hours
+  * Actual Person-Hours:<b> 5 Hours
 <br/>
 
 **_Tickets Worked On_:** <br />
 * https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/40
-
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/34
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/39
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/43
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/42
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/33
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/38
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/46
 **_Follow-Up Actions_:** Finish working on Sprint 3. <br />
 
 # Team Meeting 11.26
@@ -69,13 +75,14 @@
   * Estimated Person-Hours:<b> 
   * Actual Person-Hours:<b> 
 * Sophia: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours:<b> 
-  * Actual Person-Hours:<b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/44, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/45
+  * Worked on the script and the slides and worked on creating the actual video recording.
+  * Estimated Person-Hours:<b> 3 Hours
+  * Actual Person-Hours:<b> 5 Hours
 <br/>
 
 **_Tickets Worked On_:** <br />
-* 
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/44
+* https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/45
 
 **_Follow-Up Actions_:** Finish Project 3. <br />

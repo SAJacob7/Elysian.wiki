@@ -55,15 +55,15 @@
 **_Individual Contributions_:** <br />
 
 * Anna:
-  * Tickets Worked On: 
-  * Added 3 starting pages for first-time users entering the app. Webscraped images for recommended travel destinations.
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/44, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/45
+  * Webscraped images for recommended travel destinations. Worked on making the presentations and adding animations and transitions. Created the presentation video with the team.
+  * Estimated Person-Hours: <b> 3 hours
+  * Actual Person-Hours: <b> 7 hours
 * Kusuma: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/44, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/45
   * Helped with testing the app, worked on the presentation slides, writing the script, fixed Firebase Backend, and worked on creating the actual presentation video recording
-  * Estimated Person-Hours:<b> 3 Hours
-  * Actual Person-Hours:<b> 5 Hours
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 5 hours
 * Nikka:
   * Tickets Worked On: 
   * 
@@ -77,8 +77,8 @@
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/44, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/45
   * Worked on the script and the slides and worked on creating the actual video recording.
-  * Estimated Person-Hours:<b> 3 Hours
-  * Actual Person-Hours:<b> 5 Hours
+  * Estimated Person-Hours:<b> 3 hours
+  * Actual Person-Hours:<b> 5 hours
 <br/>
 
 **_Tickets Worked On_:** <br />

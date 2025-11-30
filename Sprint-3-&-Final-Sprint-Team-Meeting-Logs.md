@@ -60,10 +60,10 @@
   * Estimated Person-Hours: <b> 
   * Actual Person-Hours: <b> 
 * Kusuma: 
-  * Tickets Worked On: 
-  * 
-  * Estimated Person-Hours: <b> 
-  * Actual Person-Hours: <b> 
+  * Tickets Worked On: https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/44, https://github.com/SAJacob7/Capstone_Team_Generated_Group30_Project/issues/45
+  * Helped with testing the app, worked on the presentation slides, writing the script, fixed Firebase Backend, and worked on creating the actual presentation video recording
+  * Estimated Person-Hours:<b> 3 Hours
+  * Actual Person-Hours:<b> 5 Hours
 * Nikka:
   * Tickets Worked On: 
   * 

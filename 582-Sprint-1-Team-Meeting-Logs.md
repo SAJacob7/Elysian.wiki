@@ -2,7 +2,7 @@
 **_Date_:** January 29, 2026 <br />
 **_Time_:** 11:00-12:00 PM <br />
 **_Location_:** In-person Meeting <br />
-**_Objective_:** Finish Initial Requirement Stack and start Initial Architecture Document <br />
+**_Objective_:** Finish Initial Requirement Stack and start Initial Architecture Document. <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 
 **_Individual Contributions_:** <br />

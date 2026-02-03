@@ -1,4 +1,4 @@
-# Team Meeting 01:29
+# Team Meeting 01.29
 **_Date_:** January 29, 2026 <br />
 **_Time_:** 11:00-1:00 PM <br />
 **_Location_:** In-person Meeting <br />
@@ -41,7 +41,7 @@
 
 **_Follow-Up Actions_:** Work on Sprint 1 requirements stack, artifacts, and tickets. <br />
 
-# Team Meeting 02:03
+# Team Meeting 02.03
 **_Date_:** February 03, 2026 <br />
 **_Time_:** 11:00-1:00 PM <br />
 **_Location_:** In-person Meeting <br />
@@ -82,3 +82,44 @@
 * https://github.com/SAJacob7/Elysian/issues/65
 
 **_Follow-Up Actions_:** Continue working on Sprint 1 tickets. <br />
+
+# Team Meeting 02.05
+**_Date_:** February 05, 2026 <br />
+**_Time_:** 11:00-1:00 PM <br />
+**_Location_:** In-person Meeting <br />
+**_Objective_:** Work on our individual Sprint 1 tickets. GTA meeting today. <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+
+**_Individual Contributions_:** <br />
+
+* Anna:
+  * Tickets Worked On:
+  * 
+  * Estimated Person-Hours:  hours <b>
+  * Actual Person-Hours:  hours <b> 
+* Kusuma: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:  hours <b> 
+  * Actual Person-Hours:  hours <b> 
+* Nikka:
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:  hours <b>
+  * Actual Person-Hours:  hours <b> 
+* Nimra: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:  hours <b> 
+  * Actual Person-Hours:  hours <b>
+* Sophia: 
+  * Tickets Worked On: 
+  * 
+  * Estimated Person-Hours:  hours <b> 
+  * Actual Person-Hours:  hours <b> 
+<br/>
+
+**_Tickets Worked On_:** <br />
+* 
+
+**_Follow-Up Actions_:**  <br />

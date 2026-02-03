@@ -52,27 +52,27 @@
 
 * Anna:
   * Tickets Worked On: https://github.com/SAJacob7/Elysian/issues/66
-  * As a group we worked on sprint 1 requirements artifacts documentation. 
+  * As a group we worked on Sprint 1 requirements artifacts documentation. 
   * Estimated Person-Hours: 2 hours <b>
   * Actual Person-Hours: 2 hours <b> 
 * Kusuma: 
   * Tickets Worked On: https://github.com/SAJacob7/Elysian/issues/66
-  * As a group we worked on sprint 1 requirements artifacts documentation. 
+  * As a group we worked on Sprint 1 requirements artifacts documentation. 
   * Estimated Person-Hours: 2 hours <b> 
   * Actual Person-Hours: 2 hours <b> 
 * Nikka:
   * Tickets Worked On: https://github.com/SAJacob7/Elysian/issues/66
-  * As a group we worked on sprint 1 requirements artifacts documentation. 
+  * As a group we worked on Sprint 1 requirements artifacts documentation. 
   * Estimated Person-Hours: 2 hours <b>
   * Actual Person-Hours: 2 hours <b> 
 * Nimra: 
   * Tickets Worked On: https://github.com/SAJacob7/Elysian/issues/66
-  * As a group we worked on sprint 1 requirements artifacts documentation. 
+  * As a group we worked on Sprint 1 requirements artifacts documentation. 
   * Estimated Person-Hours: 2 hours <b> 
   * Actual Person-Hours: 2 hours <b>
 * Sophia: 
   * Tickets Worked On: https://github.com/SAJacob7/Elysian/issues/66
-  * As a group we worked on sprint 1 requirements artifacts documentation. 
+  * As a group we worked on Sprint 1 requirements artifacts documentation. 
   * Estimated Person-Hours: 2 hours <b> 
   * Actual Person-Hours: 2 hours <b> 
 <br/>
